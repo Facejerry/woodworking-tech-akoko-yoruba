@@ -2,7 +2,7 @@
 
 ### Principal Researcher | Linguist | Cultural Documentarian
 
-I am a multilingual researcher specializing in the intersection of **Applied Linguistics**, **Translation**, and **Indigenous Engineering**. My work focuses on preserving the "Botanical Intelligence" of West African crafts, specifically the woodworking technologies of the Akoko-Yoruba people.
+I am a multilingual researcher specializing in the intersection of **Applied Linguistics**, **Translation**, and **Indigenous Engineering**. My work focuses on preserving the "Botanical Intelligence" of West African crafts.
 
 ---
 
@@ -12,7 +12,7 @@ I am a multilingual researcher specializing in the intersection of **Applied Lin
 - **Institutional Goal:** Transitioning from linguistic mapping to "Salvage Documentation" of endangered technical vocabularies.
 
 ## 🎓 Background
-- **B.A. Language & Linguistics (French); M.A. Translation** (French/English) | University of Benin.
+- **M.A. Translation** (French/English) | University of Benin; **B.A.Language & Linguistics (French) | Delta State University.
 - **Linguistic Expertise:** Morphosyntactic modeling, Ethno-linguistics, and Intercultural mediation.
 - **Former UBA Group Technical Assistant:** Managed multilingual learning across 10+ African subsidiaries.
 
